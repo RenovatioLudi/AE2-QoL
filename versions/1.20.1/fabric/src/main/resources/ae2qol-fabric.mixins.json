@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "gtnhqol.ae2qol.fabric.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "JeiFluidHelperMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

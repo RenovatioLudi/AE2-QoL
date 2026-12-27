@@ -1,0 +1,6 @@
+craftingtree.png, states.png and searchfield.png in this folder are textures from GT New Horizons' Applied Energistics 2
+(https://github.com/GTNewHorizons/Applied-Energistics-2-Unofficial, tag rv3-beta-1109-GTNH), unchanged.
+
+Textures and models of Applied Energistics 2 are (c) 2013 - 2015 AlgorithmX2 et al and are licensed under
+Creative Commons Attribution-NonCommercial-ShareAlike 3.0 (https://creativecommons.org/licenses/by-nc-sa/3.0/).
+These three files keep that license; the rest of AE2 QoL is LGPL-3.0-or-later.

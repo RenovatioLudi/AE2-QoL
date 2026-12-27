@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "AE2 additions from GT New Horizons: pattern terminal helpers, stored amounts in tooltips, a search key and a crafting tree view. Not affiliated with the GTNH team.",
+  "authors": ["${mod_authors}"],
+  "license": "${mod_license}",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["gtnhqol.ae2qol.fabric.FabricEntry"],
+    "client": ["gtnhqol.ae2qol.fabric.FabricClient"],
+    "jei_mod_plugin": ["gtnhqol.ae2qol.jei.Ae2QoLJeiPlugin"],
+    "modmenu": ["gtnhqol.ae2qol.fabric.ModMenuEntry"]
+  },
+  "mixins": ["ae2qol.mixins.json", "ae2qol-fabric.mixins.json"],
+  "depends": {
+    "fabricloader": ">=${fabric_loader_version}",
+    "minecraft": "${minecraft_version}",
+    "java": ">=${java_version}",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "ae2": "*",
+    "jei": "*",
+    "notenoughitems": "*"
+  }
+}

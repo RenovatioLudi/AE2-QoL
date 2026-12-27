@@ -1,0 +1,28 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "gtnhqol.ae2qol.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CraftingCalculationMixin",
+    "CraftingPlanMixin",
+    "CraftingPlanSummaryMixin",
+    "CraftingTreeNodeMixin",
+    "CraftingTreeProcessMixin",
+    "MEStorageMenuAccessor"
+  ],
+  "client": [
+    "AEBaseScreenMixin",
+    "Ae2JeiPluginMixin",
+    "ContainerScreenAccessor",
+    "CraftAmountScreenMixin",
+    "DeferredTooltipAccessor",
+    "EncodingHelperMixin",
+    "MEStorageScreenMixin",
+    "MouseHandlerMixin",
+    "NeiFastTransferMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
