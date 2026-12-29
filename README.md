@@ -1,5 +1,7 @@
 # AE2 QoL
 
+[![CurseForge downloads](https://cf.way2muchnoise.eu/1908903.svg)](https://www.curseforge.com/minecraft/mc-mods/ae2-qol)
+
 AE2 QoL brings what GT New Horizons adds around AE2's terminals to modern Applied Energistics 2: the
 NotEnoughEnergistics pattern terminal features, InventoryBogoSorter's stored amounts and search key, and GTNH's
 crafting tree view. It runs on Minecraft 1.20.1 (Forge and Fabric) and on 1.21.1, 26.1.2, 26.2, 26.3 and 26.4
