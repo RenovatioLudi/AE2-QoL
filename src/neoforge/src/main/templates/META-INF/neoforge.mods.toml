@@ -34,6 +34,14 @@ config="ae2qol.mixins.json"
     ordering="NONE"
     side="BOTH"
 
+# AE2 is what the mod adds to. Optional, so the mod still loads without it.
+[[dependencies.${mod_id}]]
+    modId="ae2"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+
 # NEI Rewrite is optional: the mod adds to it when it is installed and runs without it.
 [[dependencies.${mod_id}]]
     modId="notenoughitems"

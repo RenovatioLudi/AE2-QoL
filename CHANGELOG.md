@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- The Forge and NeoForge files now name Applied Energistics 2 as an optional dependency, as the Fabric files already
+  did. The mod itself works as it did in 0.1.0.
+
 ## 0.1.0
 
 - The first version, for 1.20.1, 1.21.1, 26.1.2, 26.2, 26.3 and 26.4: NotEnoughEnergistics' pattern terminal and

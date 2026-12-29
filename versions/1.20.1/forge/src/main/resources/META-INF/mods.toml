@@ -25,6 +25,14 @@ AE2 additions from GT New Horizons: pattern terminal helpers, stored amounts in 
     ordering="NONE"
     side="BOTH"
 
+# AE2 is what the mod adds to. Optional, so the mod still loads without it.
+[[dependencies.${mod_id}]]
+    modId="ae2"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+
 # NEI Rewrite: optional. Load after it when it is installed.
 [[dependencies.${mod_id}]]
     modId="notenoughitems"

@@ -43,9 +43,34 @@ amounts, bookmarks can be pulled from a terminal, and Ctrl on "+" can ask for an
 craft yet. The crafting tree needs it, since the server records how the plan was worked out. An operator can switch the
 amounts off for everyone with `/ae2qol tooltip off`.
 
+## Differences from GTNH
+
+- "+" starts from the ingredient AE2 would pick for your network, which can differ from the first one in the recipe
+  viewer.
+- The lists of recipes to join inputs for are per recipe category.
+- With plain JEI, the ticks and crosses on "+" replace AE2's red and blue slot highlights.
+- Fluid amounts are in mB.
+- GTNH's Pattern Interface block is not included.
+- The crafting tree shows how modern AE2 worked the plan out, so its steps and byte counts are modern AE2's. It has no
+  "ignore missing" steps, and it calls the machine "Pattern Provider".
+- The list view of the craft confirmation is AE2's own, with only the tab button added. GTNH's list of crafting CPUs,
+  "Start with follow", saving the list as an image and Shift + Cancel to bookmark missing items are not included.
+
 ## Building
 
 `tools/build.sh all` builds every version and puts the jars to test in `dist/dev/`. `tools/build.sh 26.2` builds one.
+
+A fresh clone needs some files that are not in the repository:
+
+- NEI Rewrite jars, 1.5.0 or newer, from CurseForge. Name each one `notenoughitems-DEV-<mc>-<loader>.jar`, put them in
+  one folder and point `NEI_DEV_DIR` at it.
+- For Fabric on 1.21.1 and newer, the AE2 Fabricated jar in `libs/ae2/`, under the name that `ae2_fabric` has in
+  `versions/<mc>/gradle.properties` (26.2 uses `src/gradle.properties`). For 1.21.1, also remove the
+  `Fabric-Loom-Version` line from the jar's `META-INF/MANIFEST.MF`.
+- Mod Menu for each version, as `libs/modmenu/modmenu-<mc>.jar`.
+
+Gradle needs JDK 25. The build script runs it offline. On a new machine, run `python3 tools/sync.py <mc>` and then `./gradlew build` once
+in `Versions/<mc>` to download what Gradle needs.
 
 ## Credits and license
 
@@ -56,7 +81,7 @@ The pattern terminal features come from
 from [GTNH's NotEnoughItems](https://github.com/GTNewHorizons/NotEnoughItems) (LGPL-3.0).
 
 The crafting tree view comes from [GTNH's Applied Energistics 2](https://github.com/GTNewHorizons/Applied-Energistics-2-Unofficial)
-(LGPL-3.0), tag `rv3-beta-1109-GTNH`. Its three textures in `textures/gui/tree/` are (c) AlgorithmX2 et al and stay
+(LGPL-3.0), tag `rv3-beta-1095-GTNH`. Its three textures in `textures/gui/tree/` are (c) AlgorithmX2 et al and stay
 under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/), which does not allow commercial use.
 
 AE2 QoL is licensed under the LGPL-3.0-or-later.
