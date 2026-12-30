@@ -2,8 +2,8 @@
 
 [![CurseForge downloads](https://cf.way2muchnoise.eu/1908903.svg)](https://www.curseforge.com/minecraft/mc-mods/ae2-qol)
 
-AE2 QoL brings what GT New Horizons adds around AE2's terminals to modern Applied Energistics 2: the
-NotEnoughEnergistics pattern terminal features, InventoryBogoSorter's stored amounts and search key, and GTNH's
+AE2 QoL brings extras for AE2's terminals from 1.7.10 to modern Applied Energistics 2: the
+NotEnoughEnergistics pattern terminal features, InventoryBogoSorter's stored amounts and search key, and the
 crafting tree view. It runs on Minecraft 1.20.1 (Forge and Fabric) and on 1.21.1, 26.1.2, 26.2, 26.3 and 26.4
 (NeoForge and Fabric). It is not affiliated with the GTNH team.
 
@@ -11,7 +11,7 @@ You need Applied Energistics 2. The "+" features also need JEI or NEI Rewrite, a
 Integration" mod as well. NEI Rewrite is optional and adds pulling bookmarked items out of a terminal. With NEI
 Rewrite, use a release newer than 1.4.2: older ones show no ticks or crosses on "+", keep their recipe window open
 when you press T, leave the stored amount off fluid tooltips, and don't tell which ingredients a recipe keeps or which
-outputs are by chance. The Alt hints on "+" show only with JEI. Two GTNH features are missing with either one: the
+outputs are by chance. The Alt hints on "+" show only with JEI. Two of the original features are missing with either one: the
 rules for dragging an item from the item list onto a pattern slot (JEI's own drag works as AE2 has it), and sending a
 recipe with its amounts multiplied.
 
@@ -32,7 +32,7 @@ On Fabric, AE2 comes from the unofficial AE2 Fabricated builds from 1.21.1 on, a
   from the terminal as well.
 - Ticks and crosses on "+" for ingredients your network can craft. Ctrl on "+" orders the result or what is missing,
   and Alt does the same without asking for the amount.
-- A tab on AE2's craft confirmation that shows the plan as a tree, as GTNH's AE2 does: what each step takes from
+- A tab on AE2's craft confirmation that shows the plan as a tree, as in the original: what each step takes from
   storage, what it crafts and in which machine, and what is missing, with the branches leading to it in yellow. Click a
   request to fold it, search it, hide everything that is available, or save the whole tree as an image. This needs the
   mod on the server too.
@@ -45,17 +45,17 @@ amounts, bookmarks can be pulled from a terminal, and Ctrl on "+" can ask for an
 craft yet. The crafting tree needs it, since the server records how the plan was worked out. An operator can switch the
 amounts off for everyone with `/ae2qol tooltip off`.
 
-## Differences from GTNH
+## Differences from the originals
 
 - "+" starts from the ingredient AE2 would pick for your network, which can differ from the first one in the recipe
   viewer.
 - The lists of recipes to join inputs for are per recipe category.
 - With plain JEI, the ticks and crosses on "+" replace AE2's red and blue slot highlights.
 - Fluid amounts are in mB.
-- GTNH's Pattern Interface block is not included.
+- The Pattern Interface block is not included.
 - The crafting tree shows how modern AE2 worked the plan out, so its steps and byte counts are modern AE2's. It has no
   "ignore missing" steps, and it calls the machine "Pattern Provider".
-- The list view of the craft confirmation is AE2's own, with only the tab button added. GTNH's list of crafting CPUs,
+- The list view of the craft confirmation is AE2's own, with only the tab button added. The original's list of crafting CPUs,
   "Start with follow", saving the list as an image and Shift + Cancel to bookmark missing items are not included.
 
 ## Building
